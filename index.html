@@ -1227,7 +1227,7 @@
      ----------------------------------------------------------- */
   @page {
     size: A4 portrait;
-    margin: 12mm;
+    margin: 9mm 11mm;
   }
 
   @media print {
@@ -1243,8 +1243,8 @@
     }
     body {
       background: #ffffff !important;
-      font-size: 11px;
-      line-height: 1.45;
+      font-size: 10.2px;
+      line-height: 1.38;
     }
     .reveal,
     .hero-enter {
@@ -1253,87 +1253,119 @@
       animation: none !important;
     }
     .hero-wrap {
-      padding: 0 0 18px !important;
+      padding: 0 0 12px !important;
       border-bottom: 1.5px solid var(--ink);
     }
     .hero-inner {
-      grid-template-columns: 1.6fr 0.4fr !important;
-      gap: 20px !important;
+      grid-template-columns: 1.65fr 0.35fr !important;
+      gap: 16px !important;
+    }
+    .hero-eyebrow {
+      margin-bottom: 8px !important;
+      padding: 3px 9px !important;
+      font-size: 9.5px !important;
     }
     .hero-name {
-      font-size: 32px !important;
+      font-size: 29px !important;
     }
     .hero-role-row {
-      font-size: 14px !important;
-      margin-top: 6px !important;
+      font-size: 12.5px !important;
+      margin-top: 4px !important;
+      min-height: 22px !important;
+    }
+    .role-window,
+    .role-track span {
+      height: 22px !important;
+      line-height: 22px !important;
     }
     .hero-bio {
-      font-size: 11px !important;
-      margin-top: 10px !important;
+      font-size: 10px !important;
+      line-height: 1.45 !important;
+      margin-top: 7px !important;
+    }
+    .hero-actions {
+      display: none !important;
+    }
+    .hero-meta {
+      margin-top: 9px !important;
+      font-size: 9.5px !important;
+      gap: 4px 14px !important;
     }
     .reel-card {
       animation: none !important;
       box-shadow: none !important;
-      width: 132px !important;
-      padding: 10px !important;
+      width: 112px !important;
+      padding: 8px !important;
       border: 1px solid var(--border-strong) !important;
     }
     .reel-top { display: none !important; }
-    .qr-box { width: 96px !important; height: 96px !important; padding: 4px !important; }
-    .reel-title { font-size: 10px !important; margin-top: 6px !important; }
-    .reel-sub { font-size: 8.5px !important; }
+    .qr-box { width: 82px !important; height: 82px !important; padding: 3px !important; }
+    .reel-title { font-size: 9px !important; margin-top: 5px !important; }
+    .reel-sub { font-size: 7.5px !important; }
     .stats-band {
       background: #ffffff !important;
-      padding: 12px 0 !important;
+      padding: 9px 0 !important;
     }
-    .stat-number { font-size: 20px !important; }
+    .stat-number { font-size: 17px !important; }
+    .stat-label { font-size: 9px !important; margin-top: 2px !important; }
     .section {
-      padding: 16px 0 !important;
+      padding: 12px 0 !important;
     }
     .section-soft-band {
       background: #ffffff !important;
       border: 0 !important;
     }
     .section-header {
-      margin-bottom: 12px !important;
+      margin-bottom: 8px !important;
     }
-    .section-title { font-size: 17px !important; }
+    .section-kicker { font-size: 8.5px !important; margin-bottom: 3px !important; }
+    .section-title { font-size: 15px !important; }
     .section-desc { display: none !important; }
-    .timeline { gap: 12px !important; padding-left: 20px !important; }
+    .timeline { gap: 8px !important; padding-left: 18px !important; }
     .timeline-fill { height: calc(100% - 20px) !important; }
     .exp-card {
       box-shadow: none !important;
-      padding: 12px 14px !important;
+      padding: 9px 12px !important;
       break-inside: avoid;
     }
-    .exp-node { left: -20px !important; top: 16px !important; width: 12px !important; height: 12px !important; }
-    .exp-role { font-size: 13px !important; }
-    .exp-company { font-size: 11px !important; }
-    .exp-bullets { gap: 3px !important; }
-    .exp-bullets li { font-size: 10.5px !important; line-height: 1.4 !important; }
+    .exp-node { left: -18px !important; top: 13px !important; width: 10px !important; height: 10px !important; }
+    .exp-header { margin-bottom: 6px !important; }
+    .exp-role { font-size: 12px !important; }
+    .exp-company { font-size: 10px !important; margin-top: 1px !important; }
+    .exp-date { font-size: 8.5px !important; padding: 3px 8px !important; }
+    .exp-bullets { gap: 2.5px !important; }
+    .exp-bullets li { font-size: 9.8px !important; line-height: 1.35 !important; padding-left: 12px !important; }
+    .exp-bullets li::before { top: 5px !important; width: 4px !important; height: 4px !important; }
     .tools-grid {
       grid-template-columns: repeat(3, 1fr) !important;
-      gap: 8px !important;
-      margin-bottom: 14px !important;
+      gap: 6px !important;
+      margin-bottom: 9px !important;
     }
     .tool-card {
-      padding: 8px 10px !important;
+      padding: 6px 8px !important;
+      gap: 9px !important;
       box-shadow: none !important;
     }
     .tool-icon {
-      width: 30px !important;
-      height: 30px !important;
-      font-size: 11px !important;
+      width: 26px !important;
+      height: 26px !important;
+      border-radius: 7px !important;
+      font-size: 10px !important;
       -webkit-print-color-adjust: exact !important;
       print-color-adjust: exact !important;
     }
-    .tool-info h3 { font-size: 11px !important; }
-    .tool-info p { font-size: 9px !important; }
-    .skills-split { gap: 12px !important; }
-    .skill-panel { padding: 12px 14px !important; }
-    .pill { font-size: 10px !important; padding: 4px 8px !important; }
-    .edu-card { padding: 12px 16px !important; box-shadow: none !important; }
-    .site-footer { padding: 10px 0 0 !important; font-size: 9.5px !important; }
+    .tool-info h3 { font-size: 10px !important; }
+    .tool-info p { font-size: 8px !important; }
+    .skills-split { gap: 8px !important; }
+    .skill-panel { padding: 9px 12px !important; }
+    .skill-panel h3 { font-size: 8.5px !important; margin-bottom: 6px !important; }
+    .pill-list { gap: 5px !important; }
+    .pill { font-size: 8.8px !important; padding: 3px 7px !important; }
+    .edu-card { padding: 9px 12px !important; box-shadow: none !important; }
+    .edu-degree { font-size: 12px !important; }
+    .edu-school { font-size: 9.8px !important; margin-top: 2px !important; }
+    .edu-year { font-size: 9px !important; padding: 4px 10px !important; }
+    .site-footer { padding: 8px 0 0 !important; font-size: 8.5px !important; border-top: 1px solid var(--border); margin-top: 4px; }
   }
 </style>
 </head>
@@ -1370,7 +1402,7 @@
       <div>
         <div class="hero-eyebrow hero-enter" style="--d: 0.04s">
           <span class="live-dot" aria-hidden="true"></span>
-          <span>Pune, Maharashtra · Available for Creative Roles</span>
+          <span>Pune, India · Open to Creative Roles</span>
         </div>
 
         <h1 class="hero-name font-display hero-enter" style="--d: 0.12s">
