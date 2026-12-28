@@ -1,14 +1,11 @@
 # Nikhil Ingole — Interactive Digital CV
 
-Live CV for **Nikhil Ingole** — Video Editor, Motion Designer & Visual Storyteller (Pune, Maharashtra).
+Clean, airy light-theme digital CV for **Nikhil Ingole** — Video Editor, Motion Designer & Visual Storyteller (Pune, Maharashtra).
 
-- **Live Link (Champagne Noir):** https://nikhilingolebusiness-ops.github.io/nikhil-ingole-cv/
-- **Emerald Atelier (Light Print):** https://nikhilingolebusiness-ops.github.io/nikhil-ingole-cv/?theme=emerald
-- **Teal & Copper (Cinema Grade):** https://nikhilingolebusiness-ops.github.io/nikhil-ingole-cv/?theme=teal
-- **Alabaster Sapphire (Clean Gallery):** https://nikhilingolebusiness-ops.github.io/nikhil-ingole-cv/?theme=sapphire
+- **Live Link:** https://nikhilingolebusiness-ops.github.io/nikhil-ingole-cv/
 
-## Features
-- Interactive multi-track NLE career timeline
-- 4 switchable luxury cinema themes
-- Scannable QR code linked directly to the Google Drive portfolio
-- Print-ready 1-page A4 PDF export via **Print / Save PDF**
+## Highlights
+- Clean gallery-white editorial layout designed for effortless scanning
+- Smooth scroll-linked animations, kinetic role headline, animated stats, and 3D-tilt portfolio QR card
+- Interactive scroll-drawing experience timeline
+- Print-ready white PDF export via **Save PDF**
