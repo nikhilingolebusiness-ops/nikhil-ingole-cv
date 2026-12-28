@@ -1797,6 +1797,10 @@
         const duration = target > 50 ? 1150 : 650;
         const start = performance.now();
         function frame(now) {
+          if (el.dataset.stop) {
+            el.textContent = target;
+            return;
+          }
           const t = Math.min(1, (now - start) / duration);
           const eased = 1 - Math.pow(1 - t, 3);
           el.textContent = Math.round(eased * target);
@@ -1810,6 +1814,7 @@
       function snapCounters() {
         document.querySelectorAll('.count-up').forEach((el) => {
           el.dataset.done = '1';
+          el.dataset.stop = '1';
           el.textContent = el.dataset.target;
         });
       }
