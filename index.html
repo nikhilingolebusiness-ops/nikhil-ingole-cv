@@ -1298,8 +1298,13 @@
       box-shadow: none !important;
       width: 112px !important;
       padding: 8px !important;
+      flex-direction: column !important;
+      text-align: center !important;
+      align-items: center !important;
+      gap: 0 !important;
       border: 1px solid var(--border-strong) !important;
     }
+    .reel-text { align-items: center !important; }
     .reel-top { display: none !important; }
     .qr-box { width: 82px !important; height: 82px !important; padding: 3px !important; }
     .reel-title { font-size: 9px !important; margin-top: 5px !important; }
@@ -1358,7 +1363,7 @@
     }
     .tool-info h3 { font-size: 10px !important; }
     .tool-info p { font-size: 8px !important; }
-    .skills-split { gap: 8px !important; }
+    .skills-split { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
     .skill-panel { padding: 9px 12px !important; }
     .skill-panel h3 { font-size: 8.5px !important; margin-bottom: 6px !important; }
     .pill-list { gap: 5px !important; }
@@ -1802,7 +1807,17 @@
       }
 
       // 5. Save PDF & Copy Email
-      document.getElementById('printBtn').addEventListener('click', () => window.print());
+      function snapCounters() {
+        document.querySelectorAll('.count-up').forEach((el) => {
+          el.dataset.done = '1';
+          el.textContent = el.dataset.target;
+        });
+      }
+      window.addEventListener('beforeprint', snapCounters);
+      document.getElementById('printBtn').addEventListener('click', () => {
+        snapCounters();
+        window.print();
+      });
 
       const toast = document.getElementById('toast');
       let toastTimer = null;
